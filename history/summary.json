@@ -80,17 +80,17 @@
     "url": "https://img.mcfywb.top",
     "icon": "https://console.dogecloud.com/images/icon/favicon.png",
     "slug": "image",
-    "status": "down",
-    "uptime": "97.84%",
-    "uptimeDay": "97.10%",
-    "uptimeWeek": "99.59%",
+    "status": "up",
+    "uptime": "97.71%",
+    "uptimeDay": "75.02%",
+    "uptimeWeek": "96.43%",
     "uptimeMonth": "96.94%",
-    "uptimeYear": "97.84%",
-    "time": 1641,
-    "timeDay": 0,
-    "timeWeek": 1336,
-    "timeMonth": 1652,
-    "timeYear": 1641,
+    "uptimeYear": "97.71%",
+    "time": 1640,
+    "timeDay": 1373,
+    "timeWeek": 1341,
+    "timeMonth": 1643,
+    "timeYear": 1640,
     "dailyMinutesDown": {
       "2026-07-23": 131,
       "2026-07-27": 187,
@@ -110,7 +110,7 @@
       "2026-11-29": 170,
       "2026-12-14": 613,
       "2026-12-13": 77,
-      "2026-12-23": 42
+      "2026-12-23": 360
     }
   },
   {
@@ -118,17 +118,17 @@
     "url": "https://cdn.mcfywb.top",
     "icon": "https://console.dogecloud.com/images/icon/favicon.png",
     "slug": "cdn",
-    "status": "down",
-    "uptime": "98.38%",
-    "uptimeDay": "97.44%",
-    "uptimeWeek": "99.63%",
+    "status": "up",
+    "uptime": "98.21%",
+    "uptimeDay": "75.36%",
+    "uptimeWeek": "96.48%",
     "uptimeMonth": "96.98%",
-    "uptimeYear": "98.38%",
-    "time": 1606,
-    "timeDay": 0,
-    "timeWeek": 1553,
-    "timeMonth": 1537,
-    "timeYear": 1606,
+    "uptimeYear": "98.21%",
+    "time": 1604,
+    "timeDay": 1338,
+    "timeWeek": 1526,
+    "timeMonth": 1531,
+    "timeYear": 1604,
     "dailyMinutesDown": {
       "2026-08-24": 201,
       "2026-08-23": 504,
@@ -141,7 +141,7 @@
       "2026-11-29": 165,
       "2026-12-14": 613,
       "2026-12-13": 72,
-      "2026-12-23": 37
+      "2026-12-23": 355
     }
   },
   {
